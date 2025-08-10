@@ -1,0 +1,4 @@
+﻿Flask
+Flask-Cors
+SQLAlchemy
+sqlite3-binary; python_version < '3.12'
